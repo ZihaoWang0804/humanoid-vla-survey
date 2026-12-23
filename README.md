@@ -10,7 +10,7 @@ This repository accompanies the manuscript. Publication details will be added on
 
 | File | Contents |
 |---|---|
-| `survey_ACMCSUR_supplement.pdf` | Search documentation (Appendix A), coding rules and tables (Appendix B), list of records (Appendix C), detailed comparison of the eight related surveys (Appendix D), and figures on policy conditioning and timing (Appendix E). |
+| `Online_Supplement.pdf` | Search documentation (Appendix A), coding rules and tables (Appendix B), list of records (Appendix C), detailed comparison of the eight related surveys (Appendix D), and figures on policy conditioning and timing (Appendix E). |
 | `Humanoid_VLA_supplementary_coding.xlsx` | Study-level codes behind the counts in Sections 4 to 7 of the main article. |
 
 ## Using the workbook
